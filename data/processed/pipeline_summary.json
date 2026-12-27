@@ -1,0 +1,233 @@
+{
+  "project": "cmam-malnutrition-relapse-early-warning",
+  "subtitle": "Deep Longitudinal Trajectories, Bayesian Shared-Frailty Recurrent Survival, and Caregiver Distress NLP for Child Malnutrition Retention",
+  "random_seed": 42,
+  "runtime_seconds": 27.18,
+  "timings": {
+    "data_loader_s": 0.15,
+    "module_1_nlp_s": 6.77,
+    "module_2_deep_s": 7.69,
+    "module_3_bayesian_s": 3.65,
+    "module_4_ml_cvar_s": 7.47,
+    "visualizations_s": 1.45,
+    "total_s": 27.18
+  },
+  "baseline_provenance": "live_api",
+  "cohort": {
+    "n_children": 18000,
+    "n_visits": 113678,
+    "mean_visits_per_child": 6.32,
+    "n_districts": 14,
+    "n_clinics": 42,
+    "countries": [
+      "Kenya",
+      "Ethiopia",
+      "Somalia",
+      "Malawi"
+    ],
+    "cure_rate_pct": 72.23,
+    "default_rate_pct": 13.93,
+    "relapse_rate_pct": 13.84,
+    "sam_share_pct": 52.45,
+    "sphere_compliant_clinics_baseline": 18
+  },
+  "module_1_caregiver_nlp": {
+    "n_notes_scored": 18000,
+    "embedding_dim": 16,
+    "n_beta_draws": 200,
+    "n_mc_dropout_passes": 12,
+    "val_r2_by_dimension": {
+      "maternal_distress_score": 0.8425,
+      "rutf_sharing_pressure": 0.6879,
+      "travel_fatigue_barrier": 0.8821,
+      "treatment_mistrust_score": 0.7411
+    },
+    "val_mae_by_dimension": {
+      "maternal_distress_score": 0.0628,
+      "rutf_sharing_pressure": 0.0861,
+      "travel_fatigue_barrier": 0.0704,
+      "treatment_mistrust_score": 0.0548
+    },
+    "mean_val_r2": 0.7884,
+    "mean_val_mae": 0.0685,
+    "hitl_flagged_count": 1973,
+    "hitl_flagged_pct": 10.96,
+    "ambiguous_idiom_count": 1973,
+    "ambiguous_idiom_hitl_recall_pct": 100.0,
+    "epistemic_unc_threshold": 0.1629,
+    "mean_distress_score": 0.5599,
+    "mean_sharing_score": 0.6577,
+    "mean_travel_score": 0.5266,
+    "mean_mistrust_score": 0.3893,
+    "mean_swahili_ratio": 0.1588
+  },
+  "module_2_deep_trajectory": {
+    "architecture": "2-Layer Bi-GRU (hidden=32x2) + Bahdanau Temporal Attention + Gated Residual Fusion (4-wk landmark)",
+    "landmark_weeks": 4,
+    "epochs": 12,
+    "mc_dropout_passes": 30,
+    "train_n": 10800,
+    "cal_n": 3600,
+    "test_n": 3600,
+    "horizon_program_weeks": [
+      5,
+      8,
+      12
+    ],
+    "initial_loss": 1.9914,
+    "final_loss": 0.6899,
+    "epoch_losses": [
+      1.9914,
+      1.1263,
+      0.7726,
+      0.7319,
+      0.7112,
+      0.7102,
+      0.6954,
+      0.6921,
+      0.6844,
+      0.7003,
+      0.6956,
+      0.6899
+    ],
+    "auroc_default": {
+      "h2w": 0.9592,
+      "h4w": 0.9357,
+      "h8w": 0.9297
+    },
+    "auroc_relapse": {
+      "h2w": 0.7363,
+      "h4w": 0.7731,
+      "h8w": 0.7772
+    },
+    "ibs_default": 0.0293,
+    "ibs_relapse": 0.0597,
+    "ibs_combined": 0.0445,
+    "time_mae_weeks": 1.39,
+    "mean_mc_epistemic_sd_h8": 0.0249,
+    "mean_attn_default_landmark": [
+      0.3765,
+      0.2824,
+      0.055,
+      0.2861
+    ],
+    "mean_attn_recovery_landmark": [
+      0.0008,
+      0.0006,
+      0.0008,
+      0.9978
+    ],
+    "n_showcase_cases": 300
+  },
+  "module_3_bayesian_frailty": {
+    "n_clinics": 42,
+    "n_districts": 14,
+    "n_person_period_rows": 96829,
+    "n_events_total": 4998,
+    "n_sir_candidates": 800,
+    "n_posterior_draws": 400,
+    "sir_ess": 313.9,
+    "sigma_clinic": 0.2712,
+    "sigma2_clinic": 0.0736,
+    "clinic_icc": 0.0428,
+    "clinic_icc_pct": 4.28,
+    "frailty_recovery_r": 0.9181,
+    "n_sphere_compliant_clinics": 18,
+    "highest_frailty_clinic": "SO-MSH-SC",
+    "highest_frailty_mult": 2.024,
+    "lowest_frailty_clinic": "ET-BOR-OTP1",
+    "lowest_frailty_mult": 0.537
+  },
+  "module_3_causal_mediation": {
+    "treatment": "far_clinic (travel_distance_km > 10)",
+    "mediator": "maternal_distress_score (Module 1 NLP)",
+    "outcome": "default_dropout",
+    "n_observations": 18000,
+    "n_posterior_draws": 400,
+    "path_a_dist_to_distress": 0.2577,
+    "path_b_distress_to_default_logodds": 1.4792,
+    "path_c_prime_direct_logodds": 1.1031,
+    "acme": {
+      "mean": 0.05725,
+      "ci_95_lo": 0.04219,
+      "ci_95_hi": 0.07109
+    },
+    "ade": {
+      "mean": 0.10069,
+      "ci_95_lo": 0.08363,
+      "ci_95_hi": 0.11712
+    },
+    "total_effect": {
+      "mean": 0.15793,
+      "ci_95_lo": 0.14897,
+      "ci_95_hi": 0.16832
+    },
+    "pct_mediated": {
+      "mean": 36.27,
+      "ci_95_lo": 27.42,
+      "ci_95_hi": 45.8
+    },
+    "prob_acme_gt_0": 1.0,
+    "rho_sensitivity_zero_crossing": 0.124
+  },
+  "module_4_ml_conformal": {
+    "n_cal": 3600,
+    "n_test": 3600,
+    "deep_ibs": 0.0445,
+    "lgb_ibs": 0.05,
+    "deep_crps_time": 1.106,
+    "lgb_crps_time": 1.137,
+    "ensemble_crps_time": 1.051,
+    "deep_auroc_def_h8": 0.9297,
+    "lgb_auroc_def_h8": 0.9346,
+    "ensemble_auroc_def_h8": 0.9402,
+    "deep_auroc_rel_h8": 0.7772,
+    "lgb_auroc_rel_h8": 0.7636,
+    "ensemble_auroc_rel_h8": 0.7836,
+    "conformal_q80": 0.9271,
+    "conformal_q90": 1.2813,
+    "conformal_q95": 1.6732,
+    "conformal_coverage_80_pct": 79.78,
+    "conformal_coverage_90_pct": 90.94,
+    "conformal_coverage_95_pct": 96.53,
+    "conformal_mean_width_90_weeks": 6.35,
+    "urgent_triage_test_count": 374,
+    "urgent_triage_test_pct": 10.39,
+    "min_subgroup_coverage_90_pct": 90.03,
+    "max_subgroup_coverage_90_pct": 93.54
+  },
+  "module_4_cvar_router": {
+    "chw_visit_capacity": 1200,
+    "voucher_budget_usd": 18000.0,
+    "cvar_weight": 0.35,
+    "baseline_sphere_compliant": 18,
+    "projected_sphere_compliant": 28,
+    "clinics_lifted_to_sphere": 10,
+    "unweighted_queue": {
+      "mean_retained": 797.9,
+      "ci_95_lo": 795.2,
+      "ci_95_hi": 800.5,
+      "cvar_90_retained": 795.3,
+      "mean_overload_risk": 3.6,
+      "cure_rate_lift_pp": 4.43
+    },
+    "distance_only": {
+      "mean_retained": 642.6,
+      "ci_95_lo": 630.6,
+      "ci_95_hi": 654.7,
+      "cvar_90_retained": 631.9,
+      "mean_overload_risk": 3.6,
+      "cure_rate_lift_pp": 3.57
+    },
+    "bayesian_cvar_router": {
+      "mean_retained": 869.9,
+      "ci_95_lo": 863.9,
+      "ci_95_hi": 875.5,
+      "cvar_90_retained": 864.9,
+      "mean_overload_risk": 7.4,
+      "cure_rate_lift_pp": 4.83
+    },
+    "lift_vs_unweighted_pct": 9.02,
+    "lift_vs_distance_only_pct": 35.37
+  }
+}

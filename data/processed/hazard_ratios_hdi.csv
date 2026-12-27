@@ -1,0 +1,9 @@
+covariate,log_hr_mean,hr_mean,hr_hdi_95_lo,hr_hdi_95_hi,prob_hr_gt_1
+far_clinic,0.4929,1.6389,1.4808,1.7857,1.0
+maternal_distress_z,0.1602,1.1742,1.1086,1.2288,1.0
+rutf_sharing_z,0.1557,1.1687,1.1318,1.2121,1.0
+treatment_mistrust_z,0.0464,1.0476,1.0228,1.0819,0.995
+is_sam,-0.001,0.9994,0.942,1.0566,0.48
+lean_season_z,0.1389,1.1491,1.1188,1.1776,1.0
+stockout_z,0.0674,1.0707,0.9691,1.1405,0.9525
+relapse_episode_flag,0.1337,1.1435,1.0875,1.2043,1.0

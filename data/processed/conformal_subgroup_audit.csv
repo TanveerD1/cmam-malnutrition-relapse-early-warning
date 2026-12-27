@@ -1,0 +1,8 @@
+dimension,subgroup,n_test,coverage_90_pct,mean_width_weeks,urgent_share_pct
+country,Ethiopia,1133,90.03,6.36,9.53
+country,Kenya,1124,90.75,6.3,10.5
+country,Malawi,387,93.54,6.16,10.59
+country,Somalia,956,91.21,6.49,11.19
+distress_tertile,Low Distress,1202,90.6,5.76,3.0
+distress_tertile,Moderate Distress,1198,90.48,6.51,9.35
+distress_tertile,High Distress,1200,91.75,6.79,18.83

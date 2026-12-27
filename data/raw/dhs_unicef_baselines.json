@@ -1,0 +1,64 @@
+{
+  "provenance": "live_api",
+  "fetched_at_utc": "2026-12-27T03:08:01.224076+00:00",
+  "dhs_endpoint": "https://api.dhsprogram.com/rest/dhs/data?countryIds=KE,ET,MW&indicatorIds=CN_NUTS_C_WH2,CN_NUTS_C_HA2,RH_ANCP_W_SKP&f=json",
+  "world_bank_endpoint": "https://api.worldbank.org/v2/country/KEN;ETH;SOM;MWI/indicator/SH.STA.MALN.ZS?format=json&mrv=3",
+  "api_status": {
+    "dhs_rows": 99,
+    "world_bank_rows": 12,
+    "errors": []
+  },
+  "countries": {
+    "Kenya": {
+      "iso3": "KEN",
+      "dhs_code": "KE",
+      "source_survey": "KDHS 2022 (calibrated to ASAL northern counties)",
+      "wasting_whz_lt_2_pct": 4.9,
+      "asal_hotspot_wasting_pct": 16.4,
+      "stunting_haz_lt_2_pct": 17.6,
+      "underweight_pct": 9.8,
+      "skilled_anc_pct": 66.0,
+      "distance_barrier_pct": 29.4,
+      "lean_season_peak_month": 3,
+      "wb_latest_year": 2022
+    },
+    "Ethiopia": {
+      "iso3": "ETH",
+      "dhs_code": "ET",
+      "source_survey": "EMDHS 2019 / Oromia-Somali-Afar SMART baselines",
+      "wasting_whz_lt_2_pct": 7.2,
+      "asal_hotspot_wasting_pct": 18.9,
+      "stunting_haz_lt_2_pct": 36.8,
+      "underweight_pct": 21.2,
+      "skilled_anc_pct": 43.0,
+      "distance_barrier_pct": 44.8,
+      "lean_season_peak_month": 5,
+      "wb_latest_year": 2019
+    },
+    "Somalia": {
+      "iso3": "SOM",
+      "dhs_code": "SO",
+      "source_survey": "SHDS 2020 / FSNAU Post-Deyr & Post-Gu SMART",
+      "wasting_whz_lt_2_pct": 12.1,
+      "asal_hotspot_wasting_pct": 21.8,
+      "stunting_haz_lt_2_pct": 27.9,
+      "underweight_pct": 18.4,
+      "skilled_anc_pct": 31.2,
+      "distance_barrier_pct": 52.6,
+      "lean_season_peak_month": 4
+    },
+    "Malawi": {
+      "iso3": "MWI",
+      "dhs_code": "MW",
+      "source_survey": "MDHS / MICS & Southern Shire Valley SMART",
+      "wasting_whz_lt_2_pct": 2.6,
+      "asal_hotspot_wasting_pct": 9.8,
+      "stunting_haz_lt_2_pct": 35.5,
+      "underweight_pct": 12.8,
+      "skilled_anc_pct": 50.6,
+      "distance_barrier_pct": 38.2,
+      "lean_season_peak_month": 2,
+      "wb_latest_year": 2020
+    }
+  }
+}

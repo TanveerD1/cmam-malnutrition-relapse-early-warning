@@ -1,0 +1,691 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "district_id": "ET-AFA",
+        "district_name": "Afar Zone 1",
+        "country": "Ethiopia",
+        "region_panel": "HORN",
+        "centroid_lon": 40.6,
+        "centroid_lat": 11.3,
+        "population_u5_k": 142.0,
+        "wasting_gam_pct": 19.8,
+        "enrolled": 1444,
+        "cure_rate_pct": 70.2,
+        "default_rate_pct": 16.1,
+        "relapse_rate_pct": 13.7,
+        "composite_hazard": 0.1497,
+        "mean_frailty_mult": 1.055,
+        "mean_distress": 0.581,
+        "sphere_status": "Below Target",
+        "n_sphere_compliant": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6,
+              10.2
+            ],
+            [
+              41.6,
+              10.2
+            ],
+            [
+              41.6,
+              12.4
+            ],
+            [
+              39.6,
+              12.4
+            ],
+            [
+              39.6,
+              10.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "district_id": "ET-BOR",
+        "district_name": "Borena",
+        "country": "Ethiopia",
+        "region_panel": "HORN",
+        "centroid_lon": 38.3,
+        "centroid_lat": 4.7,
+        "population_u5_k": 168.0,
+        "wasting_gam_pct": 16.5,
+        "enrolled": 1479,
+        "cure_rate_pct": 80.1,
+        "default_rate_pct": 9.3,
+        "relapse_rate_pct": 10.6,
+        "composite_hazard": 0.0995,
+        "mean_frailty_mult": 0.901,
+        "mean_distress": 0.545,
+        "sphere_status": "Sphere Compliant",
+        "n_sphere_compliant": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.1,
+              3.8
+            ],
+            [
+              39.5,
+              3.8
+            ],
+            [
+              39.5,
+              5.6
+            ],
+            [
+              37.1,
+              5.6
+            ],
+            [
+              37.1,
+              3.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "district_id": "ET-LIB",
+        "district_name": "Liben",
+        "country": "Ethiopia",
+        "region_panel": "HORN",
+        "centroid_lon": 40.8,
+        "centroid_lat": 4.7,
+        "population_u5_k": 154.0,
+        "wasting_gam_pct": 18.2,
+        "enrolled": 1524,
+        "cure_rate_pct": 73.1,
+        "default_rate_pct": 12.5,
+        "relapse_rate_pct": 14.4,
+        "composite_hazard": 0.1341,
+        "mean_frailty_mult": 0.994,
+        "mean_distress": 0.573,
+        "sphere_status": "Below Target",
+        "n_sphere_compliant": 0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.5,
+              3.8
+            ],
+            [
+              42.1,
+              3.8
+            ],
+            [
+              42.1,
+              5.6
+            ],
+            [
+              39.5,
+              5.6
+            ],
+            [
+              39.5,
+              3.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "district_id": "ET-DOO",
+        "district_name": "Doolo",
+        "country": "Ethiopia",
+        "region_panel": "HORN",
+        "centroid_lon": 44.6,
+        "centroid_lat": 7.0,
+        "population_u5_k": 118.0,
+        "wasting_gam_pct": 20.4,
+        "enrolled": 1252,
+        "cure_rate_pct": 65.7,
+        "default_rate_pct": 17.2,
+        "relapse_rate_pct": 17.2,
+        "composite_hazard": 0.1717,
+        "mean_frailty_mult": 1.083,
+        "mean_distress": 0.609,
+        "sphere_status": "Critical Watch",
+        "n_sphere_compliant": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              43.2,
+              5.8
+            ],
+            [
+              46.0,
+              5.8
+            ],
+            [
+              46.0,
+              8.2
+            ],
+            [
+              43.2,
+              8.2
+            ],
+            [
+              43.2,
+              5.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "district_id": "KE-TUR",
+        "district_name": "Turkana",
+        "country": "Kenya",
+        "region_panel": "HORN",
+        "centroid_lon": 35.6,
+        "centroid_lat": 2.9,
+        "population_u5_k": 185.0,
+        "wasting_gam_pct": 19.1,
+        "enrolled": 1852,
+        "cure_rate_pct": 67.4,
+        "default_rate_pct": 16.6,
+        "relapse_rate_pct": 16.0,
+        "composite_hazard": 0.1629,
+        "mean_frailty_mult": 1.164,
+        "mean_distress": 0.576,
+        "sphere_status": "Critical Watch",
+        "n_sphere_compliant": 0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.4,
+              1.5
+            ],
+            [
+              36.8,
+              1.5
+            ],
+            [
+              36.8,
+              4.3
+            ],
+            [
+              34.4,
+              4.3
+            ],
+            [
+              34.4,
+              1.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "district_id": "KE-MAR",
+        "district_name": "Marsabit",
+        "country": "Kenya",
+        "region_panel": "HORN",
+        "centroid_lon": 37.9,
+        "centroid_lat": 2.65,
+        "population_u5_k": 112.0,
+        "wasting_gam_pct": 15.9,
+        "enrolled": 929,
+        "cure_rate_pct": 81.2,
+        "default_rate_pct": 9.3,
+        "relapse_rate_pct": 9.6,
+        "composite_hazard": 0.0941,
+        "mean_frailty_mult": 0.825,
+        "mean_distress": 0.521,
+        "sphere_status": "Sphere Compliant",
+        "n_sphere_compliant": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.8,
+              1.5
+            ],
+            [
+              39.0,
+              1.5
+            ],
+            [
+              39.0,
+              3.8
+            ],
+            [
+              36.8,
+              3.8
+            ],
+            [
+              36.8,
+              1.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "district_id": "KE-WAJ",
+        "district_name": "Wajir",
+        "country": "Kenya",
+        "region_panel": "HORN",
+        "centroid_lon": 40.0,
+        "centroid_lat": 1.9,
+        "population_u5_k": 159.0,
+        "wasting_gam_pct": 17.4,
+        "enrolled": 1447,
+        "cure_rate_pct": 73.0,
+        "default_rate_pct": 14.4,
+        "relapse_rate_pct": 12.6,
+        "composite_hazard": 0.1351,
+        "mean_frailty_mult": 1.061,
+        "mean_distress": 0.551,
+        "sphere_status": "Below Target",
+        "n_sphere_compliant": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.0,
+              0.5
+            ],
+            [
+              41.0,
+              0.5
+            ],
+            [
+              41.0,
+              3.3
+            ],
+            [
+              39.0,
+              3.3
+            ],
+            [
+              39.0,
+              0.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "district_id": "KE-GAR",
+        "district_name": "Garissa",
+        "country": "Kenya",
+        "region_panel": "HORN",
+        "centroid_lon": 40.0,
+        "centroid_lat": -0.6,
+        "population_u5_k": 166.0,
+        "wasting_gam_pct": 14.6,
+        "enrolled": 1290,
+        "cure_rate_pct": 75.3,
+        "default_rate_pct": 11.6,
+        "relapse_rate_pct": 13.1,
+        "composite_hazard": 0.1233,
+        "mean_frailty_mult": 1.09,
+        "mean_distress": 0.499,
+        "sphere_status": "Sphere Compliant",
+        "n_sphere_compliant": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.0,
+              -1.7
+            ],
+            [
+              41.0,
+              -1.7
+            ],
+            [
+              41.0,
+              0.5
+            ],
+            [
+              39.0,
+              0.5
+            ],
+            [
+              39.0,
+              -1.7
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "district_id": "SO-BAK",
+        "district_name": "Bakool (Hudur)",
+        "country": "Somalia",
+        "region_panel": "HORN",
+        "centroid_lon": 43.6,
+        "centroid_lat": 4.2,
+        "population_u5_k": 108.0,
+        "wasting_gam_pct": 22.4,
+        "enrolled": 1295,
+        "cure_rate_pct": 67.1,
+        "default_rate_pct": 17.5,
+        "relapse_rate_pct": 15.4,
+        "composite_hazard": 0.1649,
+        "mean_frailty_mult": 1.115,
+        "mean_distress": 0.615,
+        "sphere_status": "Critical Watch",
+        "n_sphere_compliant": 0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              42.5,
+              3.2
+            ],
+            [
+              44.7,
+              3.2
+            ],
+            [
+              44.7,
+              5.2
+            ],
+            [
+              42.5,
+              5.2
+            ],
+            [
+              42.5,
+              3.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "district_id": "SO-BAY",
+        "district_name": "Bay (Baidoa)",
+        "country": "Somalia",
+        "region_panel": "HORN",
+        "centroid_lon": 43.6,
+        "centroid_lat": 2.1,
+        "population_u5_k": 194.0,
+        "wasting_gam_pct": 21.2,
+        "enrolled": 2164,
+        "cure_rate_pct": 66.3,
+        "default_rate_pct": 16.6,
+        "relapse_rate_pct": 17.1,
+        "composite_hazard": 0.1684,
+        "mean_frailty_mult": 1.184,
+        "mean_distress": 0.587,
+        "sphere_status": "Critical Watch",
+        "n_sphere_compliant": 0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              42.5,
+              1.0
+            ],
+            [
+              44.7,
+              1.0
+            ],
+            [
+              44.7,
+              3.2
+            ],
+            [
+              42.5,
+              3.2
+            ],
+            [
+              42.5,
+              1.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "district_id": "SO-MSH",
+        "district_name": "Middle Shabelle (Jowhar)",
+        "country": "Somalia",
+        "region_panel": "HORN",
+        "centroid_lon": 45.6,
+        "centroid_lat": 2.8,
+        "population_u5_k": 132.0,
+        "wasting_gam_pct": 19.6,
+        "enrolled": 1358,
+        "cure_rate_pct": 72.2,
+        "default_rate_pct": 15.2,
+        "relapse_rate_pct": 12.7,
+        "composite_hazard": 0.1397,
+        "mean_frailty_mult": 1.259,
+        "mean_distress": 0.564,
+        "sphere_status": "Below Target",
+        "n_sphere_compliant": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              44.7,
+              1.8
+            ],
+            [
+              46.5,
+              1.8
+            ],
+            [
+              46.5,
+              3.8
+            ],
+            [
+              44.7,
+              3.8
+            ],
+            [
+              44.7,
+              1.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "district_id": "MW-MGC",
+        "district_name": "Mangochi",
+        "country": "Malawi",
+        "region_panel": "MALAWI",
+        "centroid_lon": 35.3,
+        "centroid_lat": -14.3,
+        "population_u5_k": 178.0,
+        "wasting_gam_pct": 8.9,
+        "enrolled": 832,
+        "cure_rate_pct": 79.8,
+        "default_rate_pct": 9.6,
+        "relapse_rate_pct": 10.6,
+        "composite_hazard": 0.1008,
+        "mean_frailty_mult": 0.959,
+        "mean_distress": 0.474,
+        "sphere_status": "Sphere Compliant",
+        "n_sphere_compliant": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.6,
+              -15.0
+            ],
+            [
+              36.0,
+              -15.0
+            ],
+            [
+              36.0,
+              -13.6
+            ],
+            [
+              34.6,
+              -13.6
+            ],
+            [
+              34.6,
+              -15.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "district_id": "MW-CKW",
+        "district_name": "Chikwawa",
+        "country": "Malawi",
+        "region_panel": "MALAWI",
+        "centroid_lon": 34.85,
+        "centroid_lat": -16.05,
+        "population_u5_k": 119.0,
+        "wasting_gam_pct": 10.4,
+        "enrolled": 636,
+        "cure_rate_pct": 83.5,
+        "default_rate_pct": 6.8,
+        "relapse_rate_pct": 9.7,
+        "composite_hazard": 0.0819,
+        "mean_frailty_mult": 0.767,
+        "mean_distress": 0.5,
+        "sphere_status": "Sphere Compliant",
+        "n_sphere_compliant": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.2,
+              -16.6
+            ],
+            [
+              35.5,
+              -16.6
+            ],
+            [
+              35.5,
+              -15.5
+            ],
+            [
+              34.2,
+              -15.5
+            ],
+            [
+              34.2,
+              -16.6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "district_id": "MW-NSJ",
+        "district_name": "Nsanje",
+        "country": "Malawi",
+        "region_panel": "MALAWI",
+        "centroid_lon": 35.15,
+        "centroid_lat": -17.0,
+        "population_u5_k": 82.0,
+        "wasting_gam_pct": 11.3,
+        "enrolled": 498,
+        "cure_rate_pct": 72.1,
+        "default_rate_pct": 13.1,
+        "relapse_rate_pct": 14.9,
+        "composite_hazard": 0.1392,
+        "mean_frailty_mult": 1.07,
+        "mean_distress": 0.523,
+        "sphere_status": "Below Target",
+        "n_sphere_compliant": 0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.7,
+              -17.4
+            ],
+            [
+              35.6,
+              -17.4
+            ],
+            [
+              35.6,
+              -16.6
+            ],
+            [
+              34.7,
+              -16.6
+            ],
+            [
+              34.7,
+              -17.4
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
